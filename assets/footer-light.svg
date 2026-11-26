@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="Saksham Wadhwa Contact Footer">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="136" rx="16" fill="#F7F6F3" stroke="#DFDDD5" stroke-width="1.2"/>
+  <text x="44" y="48" class="sans" font-size="22" font-weight="800" fill="#0E1116">Open to Senior Data / BI Engineering roles, advisory architecture, and AKMERA product builds.</text>
+  <text x="44" y="80" class="mono" font-size="13.5" font-weight="600" fill="#1D4ED8">sakshamwadhwa3959@gmail.com   ·   saksham-wadhwa-0008.github.io   ·   linkedin.com/in/saksham-wadhwa-/</text>
+  <text x="44" y="108" class="mono" font-size="11.5" fill="#4B5563">Gurgaon, India  ·  Interactive portfolio, live demos, and sanitized resume PDF hosted at saksham-wadhwa-0008.github.io</text>
+</svg>

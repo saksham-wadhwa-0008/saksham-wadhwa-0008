@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="Verified Impact Metrics">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="124" rx="16" fill="#0D1117" stroke="#273244" stroke-width="1"/>
+  <g transform="translate(16, 14)">
+    <rect width="224" height="96" rx="12" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="16" y="34" class="sans" font-size="23" font-weight="800" fill="#F4F6FA" letter-spacing="-0.4">3.8+ Yrs</text>
+    <text x="16" y="56" class="mono" font-size="10" font-weight="700" fill="#60A5FA" letter-spacing="0.5">DATA &amp; BI ENGINEERING</text>
+    <text x="16" y="76" class="sans" font-size="11.5" fill="#9AA7BC">Gulaq by Estee · Deloitte USI</text>
+  </g>
+  <g transform="translate(252, 14)">
+    <rect width="224" height="96" rx="12" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="16" y="34" class="sans" font-size="23" font-weight="800" fill="#F4F6FA" letter-spacing="-0.4">2TB+ / $2B+</text>
+    <text x="16" y="56" class="mono" font-size="10" font-weight="700" fill="#60A5FA" letter-spacing="0.5">CLOUD DATA WAREHOUSE</text>
+    <text x="16" y="76" class="sans" font-size="11.5" fill="#9AA7BC">BigQuery Star Schema &amp; ELT</text>
+  </g>
+  <g transform="translate(488, 14)">
+    <rect width="224" height="96" rx="12" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="16" y="34" class="sans" font-size="23" font-weight="800" fill="#F4F6FA" letter-spacing="-0.4">99.9% / -30%</text>
+    <text x="16" y="56" class="mono" font-size="10" font-weight="700" fill="#60A5FA" letter-spacing="0.5">SLA &amp; RUNTIME GAIN</text>
+    <text x="16" y="76" class="sans" font-size="11.5" fill="#9AA7BC">Automated Anomaly Parity</text>
+  </g>
+  <g transform="translate(724, 14)">
+    <rect width="224" height="96" rx="12" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="16" y="34" class="sans" font-size="23" font-weight="800" fill="#F4F6FA" letter-spacing="-0.4">1,081</text>
+    <text x="16" y="56" class="mono" font-size="10" font-weight="700" fill="#60A5FA" letter-spacing="0.5">KADAM REPO COMMITS</text>
+    <text x="16" y="76" class="sans" font-size="11.5" fill="#9AA7BC">521 TS/TSX · 59 Invariants</text>
+  </g>
+  <g transform="translate(960, 14)">
+    <rect width="224" height="96" rx="12" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="16" y="34" class="sans" font-size="23" font-weight="800" fill="#F4F6FA" letter-spacing="-0.4">3x Certified</text>
+    <text x="16" y="56" class="mono" font-size="10" font-weight="700" fill="#60A5FA" letter-spacing="0.5">CLOUD &amp; BI CREDENTIALS</text>
+    <text x="16" y="76" class="sans" font-size="11.5" fill="#9AA7BC">Microsoft · GCP · AWS</text>
+  </g>
+</svg>

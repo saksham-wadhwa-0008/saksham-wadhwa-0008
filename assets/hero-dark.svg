@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Saksham Wadhwa - Data and BI Engineer, Co-Founder at Kadam, Founder at AKMERA">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseRing {
+        0%, 100% { transform: scale(1); opacity: 0.45; }
+        50% { transform: scale(1.09); opacity: 0.85; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .ring-anim { transform-origin: 960px 170px; animation: pulseRing 4.5s ease-in-out infinite; }
+      .dot-anim { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="#0D1117" stroke="#273244" stroke-width="1.5"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid-dark)"/>
+
+  <rect x="44" y="34" width="510" height="30" rx="15" fill="#1A2332" stroke="#303D52" stroke-width="1"/>
+  <circle cx="63" cy="49" r="4.5" fill="#10B981" class="dot-anim"/>
+  <text x="78" y="53" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">SENIOR BI &amp; DATA ENGINEER  |  KADAM  |  AKMERA STUDIO</text>
+
+  <text x="44" y="120" class="sans" font-size="46" font-weight="800" fill="#F4F6FA" letter-spacing="-1.2">Saksham Wadhwa</text>
+  <text x="44" y="156" class="sans" font-size="20" font-weight="600" fill="#60A5FA">Data, BI &amp; Cloud Warehousing  ·  Local-First HealthOS &amp; AI Systems</text>
+
+  <text x="44" y="196" class="sans" font-size="15.5" fill="#9AA7BC">Architecting 2TB+ governed BigQuery pipelines at Gulaq by Estee &amp; Deloitte USI.</text>
+  <text x="44" y="220" class="sans" font-size="15.5" fill="#9AA7BC">Co-Founding Kadam (iOS v1.1.1) and shipping client software via AKMERA Collective.</text>
+
+  <g transform="translate(44, 250)">
+    <rect x="0" y="0" width="198" height="36" rx="8" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="14" y="22.5" class="mono" font-size="11.5" font-weight="600" fill="#F4F6FA">Gulaq by Estee · Gurgaon</text>
+
+    <rect x="210" y="0" width="184" height="36" rx="8" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="224" y="22.5" class="mono" font-size="11.5" font-weight="600" fill="#F4F6FA">Ex-Deloitte USI · BLR</text>
+
+    <rect x="406" y="0" width="174" height="36" rx="8" fill="#141B24" stroke="#273244" stroke-width="1"/>
+    <text x="420" y="22.5" class="mono" font-size="11.5" font-weight="600" fill="#F59E0B">3x Cloud &amp; BI Certs</text>
+  </g>
+
+  <rect x="760" y="34" width="396" height="272" rx="16" fill="#141B24" stroke="#273244" stroke-width="1.2"/>
+  <circle cx="960" cy="170" r="102" fill="none" stroke="#273244" stroke-width="1" stroke-dasharray="4 5"/>
+  <circle cx="960" cy="170" r="76" fill="none" stroke="#60A5FA" stroke-width="1.4" class="ring-anim"/>
+
+  <rect x="784" y="56" width="166" height="104" rx="12" fill="#1A2332" stroke="#303D52" stroke-width="1"/>
+  <g transform="translate(800, 72) scale(0.3)">
+    <path d="M56 18 L4 41 L56 64 Z" fill="#F4A48A" stroke="#F4A48A" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M64 48 L124 72 L64 96 Z" fill="#A99BC1" stroke="#A99BC1" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="52" y="8" width="16" height="112" rx="3" fill="#E0A52E"/>
+    <rect x="0" y="0" width="128" height="16" rx="3" fill="#F6F1EB"/>
+  </g>
+  <text x="850" y="90" class="sans" font-size="14" font-weight="700" fill="#F4F6FA">Kadam</text>
+  <text x="850" y="109" class="mono" font-size="10.5" fill="#9AA7BC">Co-Founder</text>
+  <text x="800" y="142" class="mono" font-size="10.5" font-weight="600" fill="#F59E0B">1,081 commits · v1.1.1</text>
+
+  <rect x="966" y="56" width="166" height="104" rx="12" fill="#0B0F19" stroke="#253047" stroke-width="1"/>
+  <g transform="translate(978, 68) scale(0.22)">
+    <polygon points="100,18 78,50 122,50" fill="#FF5722"/>
+    <path d="M 25 165 L 78 62 L 58 62 L 10 165 Z" fill="#F8FAFC"/>
+    <path d="M 175 165 L 122 62 L 142 62 L 190 165 Z" fill="#F8FAFC"/>
+    <circle cx="100" cy="115" r="4.5" fill="#FF5722"/>
+  </g>
+  <text x="1032" y="90" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">AKMERA</text>
+  <text x="1032" y="109" class="mono" font-size="10.5" fill="#94A3B8">Product Studio</text>
+  <text x="982" y="142" class="mono" font-size="10.5" font-weight="600" fill="#FF8A65">4+ Client Shipped</text>
+
+  <rect x="784" y="176" width="348" height="106" rx="12" fill="#1A2332" stroke="#303D52" stroke-width="1"/>
+  <text x="802" y="201" class="mono" font-size="10.5" font-weight="700" fill="#60A5FA" letter-spacing="0.8">VERIFIED ENGINEERING FOOTPRINT</text>
+  <text x="802" y="227" class="sans" font-size="13.5" font-weight="600" fill="#F4F6FA">2TB+ BigQuery ($2B+ Claims)  ·  99.9% Parity</text>
+  <text x="802" y="249" class="sans" font-size="13.5" font-weight="600" fill="#F4F6FA">76,279 Food FTS5  ·  SQLCipher + BIP-39</text>
+  <text x="802" y="270" class="mono" font-size="10.5" fill="#9AA7BC">MCA JAIN (2025) · BCA REVA (2022)</text>
+</svg>

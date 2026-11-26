@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Kadam HealthOS Flagship Banner">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes kadamBreath {
+        0%, 100% { transform: scale(1); opacity: 0.45; }
+        50% { transform: scale(1.06); opacity: 0.85; }
+      }
+      .breath { transform-origin: 112px 120px; animation: kadamBreath 5s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="1200" height="240" rx="18" fill="#F7F3EC" stroke="#E4D9C8" stroke-width="1.5"/>
+
+  <circle cx="112" cy="120" r="68" fill="#FFFFFF" stroke="#8A5A0E" stroke-width="1.5" class="breath"/>
+  <g transform="translate(64, 75) scale(0.75)">
+    <path d="M56 18 L4 41 L56 64 Z" fill="#BE5238" stroke="#BE5238" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M64 48 L124 72 L64 96 Z" fill="#6F5F94" stroke="#6F5F94" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="52" y="8" width="16" height="112" rx="3" fill="#A9741A"/>
+      <rect x="0" y="0" width="128" height="16" rx="3" fill="#16123B"/>
+  </g>
+
+  <text x="218" y="58" class="mono" font-size="11.5" font-weight="700" fill="#A6432A" letter-spacing="1.1">FLAGSHIP VENTURE · CO-FOUNDER &amp; ARCHITECT · KADAM.HEALTH</text>
+  <text x="218" y="102" class="sans" font-size="38" font-weight="800" fill="#1A1640" letter-spacing="-0.8">Kadam: Local-First Health Intelligence OS</text>
+  <text x="218" y="132" class="sans" font-size="15.5" fill="#4A435C">Zero-invention physiology across Recovery, Strain, Sleep, Indian Nutrition, and Cycle Tracking. iOS v1.1.1 in App Store Review.</text>
+
+  <g transform="translate(218, 156)">
+    <rect x="0" y="0" width="224" height="60" rx="10" fill="#FFFFFF" stroke="#E4D9C8" stroke-width="1"/>
+    <text x="14" y="25" class="sans" font-size="16.5" font-weight="800" fill="#1A1640">1,081 Commits</text>
+    <text x="14" y="45" class="mono" font-size="10" fill="#4A435C">521 TS/TSX · 59 Invariants</text>
+
+    <rect x="236" y="0" width="234" height="60" rx="10" fill="#FFFFFF" stroke="#E4D9C8" stroke-width="1"/>
+    <text x="250" y="25" class="sans" font-size="16.5" font-weight="800" fill="#1A1640">76,279 Indian Foods</text>
+    <text x="250" y="45" class="mono" font-size="10" fill="#4A435C">Offline FTS5 · ICMR-NIN 2017</text>
+
+    <rect x="482" y="0" width="232" height="60" rx="10" fill="#FFFFFF" stroke="#E4D9C8" stroke-width="1"/>
+    <text x="496" y="25" class="sans" font-size="16.5" font-weight="800" fill="#1A1640">SQLCipher + BIP-39</text>
+    <text x="496" y="45" class="mono" font-size="10" fill="#4A435C">Zero-Knowledge Local Vault</text>
+
+    <rect x="726" y="0" width="228" height="60" rx="10" fill="#FFFFFF" stroke="#E4D9C8" stroke-width="1"/>
+    <text x="740" y="25" class="sans" font-size="16.5" font-weight="800" fill="#1A1640">6-Provider AI + LoRA</text>
+    <text x="740" y="45" class="mono" font-size="10" fill="#4A435C">CF Worker · verify.ts · 13K Ex.</text>
+  </g>
+</svg>
