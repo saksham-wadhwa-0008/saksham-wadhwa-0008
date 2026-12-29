@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-light.svg" alt="Saksham Wadhwa - Senior BI and Data Engineer, Co-Founder at Kadam, Founder at AKMERA" width="100%" />
+  <img src="./assets/hero-light.svg" alt="Saksham Wadhwa - Specialist at Bain & Company, Co-Founder at Kadam, Founder at AKMERA" width="100%" />
 </picture>
 
 <br /><br />
@@ -31,7 +31,8 @@
 
 I build governed cloud data platforms by day and ship local-first consumer software and studio products outside core work hours.
 
-- **Day Role (`04/2026 - Present`, Gurgaon):** **Senior Analyst (BI)** at **Gulaq by Estee**, owning 0-to-1 Business Intelligence architecture, Google Cloud Run Python ETL migrations into BigQuery, Salesforce Marketing Cloud cohort integrations, and executive Looker Studio funnel reporting.
+- **Day Role (`12/2026 - Present`, Gurgaon):** **Specialist, Corporate Relations - Data Insights** at **Bain & Company**, bridging executive corporate relations analytics with governed data systems.
+- **Prior 0-to-1 BI Build (`04/2026 - 12/2026`, Gurgaon):** **Senior Analyst (BI)** at **Gulaq by Estee**, owning 0-to-1 Business Intelligence architecture, Google Cloud Run Python ETL migrations into BigQuery, Salesforce Marketing Cloud cohort integrations, and executive Looker Studio funnel reporting.
 - **Enterprise Foundation (`02/2023 - 04/2026`, Bengaluru):** **Data Analyst / BI Engineer** at **Deloitte USI**, architecting a **2TB+ Google BigQuery warehouse ($2B+ healthcare claims)** with Kimball Star Schemas, **99.9%** automated row-level reconciliation parity, **30%** pipeline runtime reductions, and **50+** self-service dashboards for **200+** stakeholders.
 - **Consumer Venture:** **Co-Founder** at **[Kadam](https://kadam.health)**, a local-first personal health OS (**Live Web Waitlist**, **iOS v1.1.1 in App Store Review**).
 - **Independent Studio:** **Founder** at **AKMERA**, an independent engineering and product studio operating as a pre-incorporation collective and independent sister venture to Kadam, shipping production commerce, 3D web experiences, and operational SaaS for founder-led businesses.
@@ -146,7 +147,9 @@ I build governed cloud data platforms by day and ship local-first consumer softw
 
 ### Experience & Education
 
-- **Senior Analyst (BI)**, *Gulaq by Estee* (`04/2026 - Present | Gurgaon`)
+- **Specialist, Corporate Relations - Data Insights**, *Bain & Company* (`12/2026 - Present | Gurgaon`)
+  Corporate relations analytics, executive insights, and governed data decision systems.
+- **Senior Analyst (BI)**, *Gulaq by Estee* (`04/2026 - 12/2026 | Gurgaon`)
   Greenfield 0-to-1 BI infrastructure, Cloud Run Python ETL pipelines into BigQuery, Salesforce Marketing Cloud cohort automation, and Looker Studio executive funnels.
 - **Data Analyst / BI Engineer**, *Deloitte USI* (`02/2023 - 04/2026 | Bengaluru`)
   **2TB+** BigQuery warehouse (**$2B+** healthcare claims), Kimball Star Schema modeling, **99.9%** automated reconciliation, **30%** pipeline runtime speedup, and **50+** Power BI / Looker Studio / Tableau dashboards.
